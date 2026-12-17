@@ -8,6 +8,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Apply Now | Avantis Security</title>
 <meta name="description" content="Apply to join the Avantis Security team. Submit your BSP licence, CV, and availability.">
+<link rel="canonical" href="https://avantissecurity.ca/apply.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Apply Now | Avantis Security">
+<meta property="og:url" content="https://avantissecurity.ca/apply.html">
+<meta property="og:locale" content="fr_CA">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -192,6 +197,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;margin-top:0;}
           <textarea id="message" name="message" placeholder="Relevant experience, certifications, languages spoken, or anything else you'd like us to know..."></textarea>
         </div>
 
+<div class="form-group"><label style="display:flex;gap:10px;align-items:flex-start;text-transform:none;letter-spacing:0;font-size:13px;font-weight:400;cursor:pointer;line-height:1.5;"><input type="checkbox" id="consent" name="consent" required style="width:auto;margin-top:3px;flex:none;accent-color:#D4AF37;"><span><span data-i18n="consent_a">I consent to Avantis Security collecting and using my information, including my BSP licence card photo and CV, to assess my application, as described in the</span> <a href="privacy.html" target="_blank" rel="noopener" data-i18n="ft_privacy" style="color:#D4AF37;text-decoration:underline;">Privacy Policy</a>.</span></label></div>
         <button type="submit" class="btn form-submit" id="submit-btn" data-i18n="app_submit">Submit Application &rarr;</button>
         <div class="form-error" id="form-error"></div>
       </form>
@@ -212,7 +218,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;margin-top:0;}
           <li data-i18n="app_req_1">Valid BSP (Bureau de la sécurité privée) licence</li>
           <li data-i18n="app_req_2">First Aid / CPR certification (asset)</li>
           <li data-i18n="app_req_3">Use of Force training (asset)</li>
-          <li data-i18n="app_req_4">Clean criminal background check</li>
+          <li data-i18n="app_req_4">Meets BSP licensing requirements</li>
           <li data-i18n="app_req_5">Reliable transportation</li>
           <li data-i18n="app_req_6">Bilingual (French &amp; English) preferred</li>
         </ul>
@@ -246,13 +252,15 @@ footer{border-top:1px solid var(--line);padding:40px 0;margin-top:0;}
         <a href="index.html" data-i18n="nav_home">Home</a>
         <a href="contact.html" data-i18n="nav_contact">Contact</a>
         <a href="careers.html">Careers</a>
+        <a href="privacy.html" data-i18n="ft_privacy">Privacy Policy</a>
+        <a href="terms.html" data-i18n="ft_terms">Terms of Service</a>
       </div>
     </div>
   </div>
 </footer>
 
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1"></script>
 <script>
 function showFileName(inputId, labelId) {
   try {
@@ -286,7 +294,7 @@ function showFileName(inputId, labelId) {
 })();
 
 // ── EN / FR Translation ──
-var LANG = (function(){ try { return localStorage.getItem('avantis_lang') || 'en'; } catch(e){ return 'en'; } })();
+var LANG = (function(){ try { return localStorage.getItem('avantis_lang') || 'fr'; } catch(e){ return 'fr'; } })();
 var T = {
   en: {
     app_label:'Join Avantis Security', app_h1:'Apply for a Position',
@@ -307,6 +315,8 @@ var T = {
     app_notes_l:'Additional Notes (optional)',
     app_notes_p:"Relevant experience, certifications, languages spoken, or anything else you'd like us to know...",
     app_submit:'Submit Application \u2192',
+    ft_privacy:'Privacy Policy', ft_terms:'Terms of Service',
+    consent_a:'I consent to Avantis Security collecting and using my information, including my BSP licence card photo and CV, to assess my application, as described in the',
     app_success_h:'Thank You for Applying!',
     app_success_p1:"We've received your application and we're excited to learn more about you.",
     app_success_p2:'Our team will carefully review your profile and get back to you within 48 hours.',
@@ -315,7 +325,7 @@ var T = {
     app_req_1:'Valid BSP (Bureau de la s\u00E9curit\u00E9 priv\u00E9e) licence',
     app_req_2:'First Aid / CPR certification (asset)',
     app_req_3:'Use of Force training (asset)',
-    app_req_4:'Clean criminal background check',
+    app_req_4:'Meets BSP licensing requirements',
     app_req_5:'Reliable transportation',
     app_req_6:'Bilingual (French &amp; English) preferred',
     app_offer_1:'Competitive hourly rates',
@@ -348,6 +358,8 @@ var T = {
     app_notes_l:'Notes suppl\u00E9mentaires (optionnel)',
     app_notes_p:'Exp\u00E9rience pertinente, certifications, langues parl\u00E9es, ou tout autre information que vous souhaitez partager...',
     app_submit:'Soumettre la candidature \u2192',
+    ft_privacy:'Politique de confidentialité', ft_terms:'Conditions d\'utilisation',
+    consent_a:'Je consens à ce qu\'Avantis Security recueille et utilise mes renseignements, y compris la photo de ma carte BSP et mon CV, afin d\'évaluer ma candidature, comme décrit dans la',
     app_success_h:'Merci pour votre candidature !',
     app_success_p1:'Nous avons bien re\u00E7u votre candidature et nous sommes impatients d\'en apprendre davantage sur vous.',
     app_success_p2:'Notre \u00E9quipe examinera attentivement votre profil et vous recontactera dans les 48 heures.',
@@ -356,7 +368,7 @@ var T = {
     app_req_1:'Licence BSP (Bureau de la s\u00E9curit\u00E9 priv\u00E9e) valide',
     app_req_2:'Certification Premiers soins / RCR (atout)',
     app_req_3:'Formation Usage de la force (atout)',
-    app_req_4:'V\u00E9rification des ant\u00E9c\u00E9dents judiciaires',
+    app_req_4:'R\u00E9pond aux exigences du BSP pour l\'obtention du permis',
     app_req_5:'Transport fiable',
     app_req_6:'Bilingue (fran\u00E7ais et anglais) pr\u00E9f\u00E9r\u00E9',
     app_offer_1:'Taux horaires comp\u00E9titifs',
@@ -378,7 +390,7 @@ function applyLang(lang) {
       if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
         el.placeholder = T[lang][key];
       } else if (el.tagName === 'OPTION') {
-        el.textContent = T[lang][key];
+        el.innerHTML = T[lang][key];
       } else {
         el.innerHTML = T[lang][key];
       }
@@ -407,7 +419,7 @@ async function submitApplication(e) {
   e.preventDefault();
   var btn = document.getElementById('submit-btn');
   btn.disabled = true;
-  btn.textContent = 'Submitting...';
+  btn.textContent = LANG==='fr' ? 'Envoi en cours...' : 'Submitting...';
   var err = document.getElementById('form-error');
   err.style.display = 'none';
 
@@ -431,10 +443,10 @@ async function submitApplication(e) {
   var {error} = await _supa.from('job_applications').insert([payload]);
 
   if (error) {
-    err.textContent = 'Something went wrong. Please email us at info@avantissecurity.ca';
+    err.textContent = LANG==='fr' ? 'Une erreur est survenue. Veuillez nous écrire à info@avantissecurity.ca' : 'Something went wrong. Please email us at info@avantissecurity.ca';
     err.style.display = 'block';
     btn.disabled = false;
-    btn.textContent = 'Submit Application →';
+    btn.innerHTML = T[LANG].app_submit;
   } else {
     // Send email notification
     await _supa.functions.invoke('notify-application', { body: payload });

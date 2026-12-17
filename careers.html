@@ -293,7 +293,6 @@
       <div class="foot-col">
         <h4 data-i18n="ft_resources">Resources</h4>
         <a href="https://www.bspquebec.ca/fr" target="_blank" rel="noopener" data-i18n="ft_bsp">Bureau de la sécurité privée (BSP)</a>
-        <a href="https://www.bspquebec.ca/fr/70/covid-19-br-faire-une-demande-en-ligne?search=covid" target="_blank" rel="noopener" data-i18n="ft_bsp_apply">Faire une demande en ligne (BSP)</a>
       </div>
       <div class="foot-col">
         <h4 data-i18n="ft_company">Company</h4>
@@ -316,8 +315,8 @@
     <div class="foot-bottom">
       <span data-i18n="ft_rights">&copy; 2026 Avantis Security. All rights reserved.</span>
       <div style="display:flex;gap:20px;">
-        <a href="#" data-i18n="ft_privacy">Privacy Policy</a>
-        <a href="#" data-i18n="ft_terms">Terms of Service</a>
+        <a href="privacy.html" data-i18n="ft_privacy">Privacy Policy</a>
+        <a href="terms.html" data-i18n="ft_terms">Terms of Service</a>
       </div>
     </div>
   </div>
@@ -333,7 +332,7 @@ document.querySelectorAll('a[href^="#"]').forEach(function(a){
 </script>
 
 <script>
-var LANG = localStorage.getItem('avantis_lang') || 'en';
+var LANG = localStorage.getItem('avantis_lang') || 'fr';
 var T = {
   en: {
     nav_home:'Home', nav_services:'Services', nav_about:'About', nav_contact:'Contact', nav_careers:'Careers',
@@ -369,9 +368,9 @@ var T = {
     svc2_h:'Access Control', svc2_p:'Customized systems to restrict access to sensitive areas and manage who enters and exits your facility.',
     svc3_h:'Reception Security', svc3_p:'Professional access control combined with courteous visitor management at your front desk.',
     svc4_h:'Mobile Patrol', svc4_p:'Surveillance to detect and prevent potential threats through regular mobile patrols across your property.',
-    svc5_h:'Sporting &amp; Cultural Events', svc5_p:'Our experienced team guarantees the security of your event — crowd management, access control, and emergency response.',
+    svc5_h:'Sporting &amp; Cultural Events', svc5_p:'Our experienced team is dedicated to the security of your event — crowd management, access control, and emergency response.',
     svc6_h:'Crowd Management', svc6_p:'Orderly and secure flow of participants, minimizing potential risks at large gatherings and public venues.',
-    svc7_h:'Nightlife Security', svc7_p:'Safety, security, and a positive experience for your nightlife events — bars, clubs, and late-night venues.',
+    svc7_h:'Construction Site Security', svc7_p:'Around-the-clock surveillance and patrol of active and inactive construction sites — preventing theft, vandalism, and unauthorized access to protect your equipment and assets.',
     svc8_h:'Close Protection', svc8_p:'Protection tailored to your specific personal security needs. Discreet, professional escorts for executives and VIPs.',
     svc_cta_p:'Get a free consultation with our security specialists. We\'ll build a protection plan tailored to your needs.',
 
@@ -403,7 +402,7 @@ var T = {
     con_phone_fl:'Phone Number', con_phone_fp:'+1 (514) 000-0000',
     con_svc_l:'Service of Interest', con_svc_p:'Select a service...',
     con_msg_l:'Message *', con_msg_p:'Tell us about your security needs, location, and any specific requirements...',
-    con_submit:'Send Message &rarr;', con_success:'&#10003; Thank you! We\'ll be in touch within 24 hours.',
+    con_submit:'Send Message &rarr;', con_success:'&#10003; Thank you! We\'ll be in touch within 48 hours.',
 
     /* Careers */
     car_label:'Join the Team', car_h1:'Careers at Avantis Security',
@@ -449,9 +448,9 @@ var T = {
     svc2_h:'Contrôle des accès', svc2_p:'Systèmes personnalisés pour restreindre l\'accès aux zones sensibles et gérer les entrées et sorties.',
     svc3_h:'Sécurité à la réception', svc3_p:'Contrôle d\'accès professionnel combiné à une gestion courtoise des visiteurs à votre réception.',
     svc4_h:'Patrouille mobile', svc4_p:'Surveillance pour détecter et prévenir les menaces potentielles grâce à des patrouilles mobiles régulières.',
-    svc5_h:'Événements sportifs &amp; culturels', svc5_p:'Notre équipe expérimentée garantit la sécurité de votre événement — gestion des foules, contrôle des accès et intervention d\'urgence.',
+    svc5_h:'Événements sportifs &amp; culturels', svc5_p:'Notre équipe expérimentée veille à la sécurité de votre événement — gestion des foules, contrôle des accès et intervention d\'urgence.',
     svc6_h:'Gestion des foules', svc6_p:'Flux ordonné et sécurisé des participants, minimisant les risques potentiels lors de grands rassemblements.',
-    svc7_h:'Sécurité en milieu festif', svc7_p:'Sécurité et expérience positive pour vos événements nocturnes — bars, clubs et établissements de nuit.',
+    svc7_h:'Sécurité de chantier', svc7_p:'Surveillance et patrouille 24h/24 des chantiers actifs et inactifs — prévention du vol, du vandalisme et des accès non autorisés pour protéger vos équipements et actifs.',
     svc8_h:'Protection rapprochée', svc8_p:'Protection adaptée à vos besoins personnels spécifiques. Escorte discrète et professionnelle pour dirigeants et personnalités.',
     svc_cta_p:'Obtenez une consultation gratuite avec nos spécialistes. Nous élaborerons un plan de protection adapté à vos besoins.',
 
@@ -483,7 +482,7 @@ var T = {
     con_phone_fl:'Numéro de téléphone', con_phone_fp:'+1 (514) 000-0000',
     con_svc_l:'Service d\'intérêt', con_svc_p:'Sélectionnez un service...',
     con_msg_l:'Message *', con_msg_p:'Décrivez vos besoins en sécurité, votre emplacement et toute exigence particulière...',
-    con_submit:'Envoyer le message &rarr;', con_success:'&#10003; Merci! Nous vous contacterons dans les 24 heures.',
+    con_submit:'Envoyer le message &rarr;', con_success:'&#10003; Merci! Nous vous contacterons dans les 48 heures.',
 
     /* Careers */
     car_label:'Rejoignez l\'équipe', car_h1:'Carrières chez Avantis Sécurité',
@@ -508,7 +507,7 @@ function applyLang(lang) {
       if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
         el.placeholder = T[lang][key];
       } else if (el.tagName === 'OPTION') {
-        el.textContent = T[lang][key];
+        el.innerHTML = T[lang][key];
       } else {
         el.innerHTML = T[lang][key];
       }
