@@ -413,6 +413,17 @@ function _okFile(f, maxMB, exts) {
 }
 async function submitApplication(e) {
   e.preventDefault();
+  try { await _submitApplication(e); }
+  catch (ex) {
+    console.error(ex);
+    var el = document.getElementById('form-error');
+    el.textContent = LANG==='fr' ? 'Une erreur est survenue. Veuillez nous écrire à info@avantissecurity.ca' : 'Something went wrong. Please email us at info@avantissecurity.ca';
+    el.style.display = 'block';
+    var b = document.getElementById('submit-btn'); b.disabled = false; b.innerHTML = T[LANG].app_submit;
+  }
+}
+async function _submitApplication(e) {
+  e.preventDefault();
   if (document.getElementById('hp') && document.getElementById('hp').value) return;
   var btn = document.getElementById('submit-btn');
   btn.disabled = true;

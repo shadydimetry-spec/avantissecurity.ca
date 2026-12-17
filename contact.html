@@ -309,6 +309,15 @@ const _supa = supabase.createClient(
 
 async function submitContactForm(e) {
   e.preventDefault();
+  try { await _submitContactForm(e); }
+  catch (ex) {
+    console.error(ex);
+    var b = document.getElementById('con-submit-btn'); if (b) b.disabled = false;
+    alert(LANG==='fr' ? 'Une erreur est survenue. Veuillez nous écrire à info@avantissecurity.ca' : 'Something went wrong. Please email us at info@avantissecurity.ca');
+  }
+}
+async function _submitContactForm(e) {
+  e.preventDefault();
   if (document.getElementById('hp') && document.getElementById('hp').value) return;
   var btn = document.getElementById('con-submit-btn');
   if(btn) btn.disabled = true;
