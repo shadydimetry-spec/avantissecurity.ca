@@ -443,6 +443,7 @@ async function _submitApplication(e) {
 
   var bspUrl = await uploadFile(bspFile, 'bsp-cards');
   var cvUrl = await uploadFile(cvFile, 'cv-resumes');
+  if ((bspFile && !bspUrl) || (cvFile && !cvUrl)) throw new Error('upload failed');
 
   var payload = {
     full_name: document.getElementById('full-name').value,
